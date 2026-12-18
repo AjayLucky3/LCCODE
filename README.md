@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/AjayLucky3/LCCODE/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/AjayLucky3/LCCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/AjayLucky3/LCCODE/tree/master/0016-3sum-closest) |
+| [0074-search-a-2d-matrix](https://github.com/AjayLucky3/LCCODE/tree/master/0074-search-a-2d-matrix) |
 | [0283-move-zeroes](https://github.com/AjayLucky3/LCCODE/tree/master/0283-move-zeroes) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AjayLucky3/LCCODE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AjayLucky3/LCCODE/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -90,4 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AjayLucky3/LCCODE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [2025-maximum-number-of-ways-to-partition-an-array](https://github.com/AjayLucky3/LCCODE/tree/master/2025-maximum-number-of-ways-to-partition-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/AjayLucky3/LCCODE/tree/master/0074-search-a-2d-matrix) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/AjayLucky3/LCCODE/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
